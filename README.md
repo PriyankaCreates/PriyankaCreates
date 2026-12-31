@@ -2,11 +2,6 @@
 **Machine Learning Engineer || Forecasting • Continual Learning • Quant Research**
 
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Love%20Letter.png" alt="Love Letter" width="25" height="25" /> **Reach out:** priyankaaaabanik@gmail.com  ~ happy to connect on research, projects, or collaborations.
-<!-- Snake Game Repo View -->
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
 
 ## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 30px></picture> About me
 🔭 **I’m currently working on:** <br>Probabilistic forecasting and how to score it fairly, continual learning when the training labels are wrong, volatility and options pricing in Indian markets, and machine learning for space weather. I’m working toward machine learning engineering and research roles, and later quantitative research.<br><br>👯 **I’m looking to collaborate on:** <br>Forecasting problems with messy data and real stakes, from solar storms to markets, and open source scientific Python, especially testing and evaluation code.<br><br>🤝 **I’m looking for help with:** <br>Turning results into papers that hold up to review, and testing trading ideas honestly after costs.<br><br>🌱 **I’m currently learning:** <br>Volatility models from the GARCH family, forecast calibration, and making continual learning hold up on larger data and networks.<br><br>💬 **Ask me about:** <br>Why weekly NIFTY options are not as overpriced as people think, why a model that ranks well can still raise too many alarms, momentum after trading costs, and probability puzzles.<br><br>⚡ **Fun fact:** <br>I read papers end to end, appendix included, and I write up what didn’t work as carefully as what did.<br><br>📍 **Background:** <br>Computer science graduate from BITS Pilani, with a strong grounding in mathematics, probability, algorithms and systems.
